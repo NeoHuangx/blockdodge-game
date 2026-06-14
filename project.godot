@@ -1,5 +1,5 @@
 ; Engine configuration file.
-; It's best edited using the editor UI and not directly,
+; It is best edited using the editor UI and not directly,
 ; since the parameters that go here are not all obvious.
 ;
 ; Format:
@@ -13,7 +13,6 @@ config_version=5
 config/name="BlockDodge"
 run/main_scene="res://Main.tscn"
 config/features=PackedStringArray("4.6", "Forward Plus")
-config/icon="res://icon.svg"
 
 [display]
 
@@ -24,4 +23,4 @@ window/stretch/aspect="keep"
 
 [rendering]
 
-environment/defaults/default_clear_color=Color(0.0392157, 0.0392157, 0.0784314, 1)
+textures/canvas_textures/default_texture_filter=0
